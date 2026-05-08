@@ -1,0 +1,17 @@
+.DS_Store
+build/
+build-*/
+cmake-build-*/
+*.o
+*.a
+*.dylib
+*.so
+/mini_redis
+/mini_redis_tests
+/mini_redis_benchmark
+*.db
+*.rdb
+*.snapshot
+*.tmp
+*.log
+mini_redis.snapshot
